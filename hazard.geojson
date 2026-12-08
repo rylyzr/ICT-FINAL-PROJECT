@@ -1,0 +1,311 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0215,
+          11.1185
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "Brgy. Canramos Coastal Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Storm surge and coastal inundation hazard along San Pedro Bay"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0185,
+          11.1045
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Brgy. Bislag Low-Lying Coast",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "High exposure to storm surge and high-tide flooding"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0158,
+          11.1112
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Poblacion Drainage & Canal Basin",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Rapid urban water accumulation during intense typhoons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0124,
+          11.1028
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Brgy. San Isidro Creek Corridor",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate overflow during prolonged monsoon or heavy rain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0085,
+          11.114
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Brgy. Pago Riverbank Area",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Seasonal bank swelling; monitor water levels closely"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0012,
+          11.1095
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Brgy. Cabuynan Interior Road",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Minor surface runoff; drains quickly after rainfall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9765,
+          11.1082
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Mt. Inapusong Eastern Slope",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Steep upland gradient; high rain-induced landslide susceptibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.982,
+          11.118
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Brgy. Mohon Upland Ridge",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Weathered soil profile on steep slope during heavy downpours"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9885,
+          11.0975
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "Brgy. Kiling Rolling Hillslope",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate slope stability; check for tension cracks after rain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9935,
+          11.124
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Brgy. Sacme Foothill Cut",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Localized road-cut erosion during sustained weather disturbances"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.999,
+          11.095
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Brgy. Tugop Gentle Terrace",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Gentle slope with established vegetation cover"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.996,
+          11.1165
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Brgy. Cogon Upper Foothill",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Low slope hazard; routine monitoring recommended"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0142,
+          11.1128
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Tanauan Municipal Covered Court / Evacuation Hub",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 1,200 pax; Central municipal evacuation facility"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0198,
+          11.1172
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "Canramos Resilient Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 600 pax; Multi-story hazard-adaptive shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0135,
+          11.1086
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Tanauan National High School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 1,500 pax; Designated school evacuation site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0168,
+          11.1135
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "Tanauan I Central School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 900 pax; Poblacion emergency shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0048,
+          11.1062
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Brgy. San Isidro Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 500 pax; Western barangay relief & shelter hub"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.011,
+          11.1205
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "Brgy. Pago Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 450 pax; Northern sector community shelter"
+      }
+    }
+  ]
+}
