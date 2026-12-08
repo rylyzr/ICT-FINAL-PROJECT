@@ -1,0 +1,311 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "Tanauan Coastal / Leyte Gulf Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Coastal municipality along Leyte Gulf (0 m lowest elevation); verify exact barangay storm surge/flood rating via MGB/MDRRMO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Brgy. San Roque Coastal Sector",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Public DRRM materials note coastal erosion in Brgy. San Roque; verify exact GPS coordinates and MGB flood/erosion rating"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Brgy. Bislig Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Populated barangay (2,103 pop. in 2020); verify local flood susceptibility and surveyed GPS coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Brgy. Pago Low-Lying Sector",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Populated barangay (3,989 pop. in 2020); verify local flood susceptibility and surveyed GPS coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Brgy. Cabuynan Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Populated barangay (3,070 pop. in 2020); verify local drainage/flood rating and surveyed GPS coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Santo Nino Poblacion Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Populated poblacion barangay (3,747 pop. in 2020); verify local flood rating and surveyed GPS coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Brgy. Maribi Terrain Zone",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Referenced in local barangay assessment noting flooding and landslide susceptibility; verify exact slope rating and GPS point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Tanauan Upper / Upland Slope (Up to 305 m)",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Tanauan elevation reaches up to 305 m; confirm rain-induced landslide susceptibility on MGB geohazard map"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "Brgy. Mohon Terrain Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Populated barangay (1,147 pop. in 2020); verify MGB landslide susceptibility and surveyed GPS coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Brgy. Kiling Terrain Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Populated barangay (1,166 pop. in 2020); verify MGB landslide susceptibility and surveyed GPS coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Brgy. Sacme Terrain Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Populated barangay (2,068 pop. in 2020); verify MGB landslide susceptibility and surveyed GPS coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Brgy. Tugop Terrain Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Populated barangay (1,062 pop. in 2020); verify MGB landslide susceptibility and surveyed GPS coordinates"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Brgy. Canramos Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Two-story, four-classroom school building-cum-evacuation center in Brgy. Canramos; verify exact GPS point and capacity"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9949,
+          11.06263
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "Brgy. Bairan Multi-Purpose Building / Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "DPWH Leyte 1st DEO civil works record for Brgy. Bairan evacuation center; verify current capacity and operational status"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Brgy. Bagacay Evacuation Center & 2nd MDRRMO Office",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "MGB Region 8 report notes an evacuation center and 2nd MDRRMO office in Brgy. Bagacay; replace with surveyed GPS point"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "Brgy. Pago Day Care Center (Evacuation Site)",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Referenced in local barangay assessment as a designated evacuation site in Brgy. Pago; verify GPS point and capacity"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Lapay Elementary School (Evacuation Site)",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Referenced in local barangay assessment as a designated evacuation site; verify exact GPS coordinates and capacity"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.016,
+          11.109
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "Brgy. Calogcog Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Referenced in local barangay assessment as having an evacuation center in Brgy. Calogcog; verify GPS point and capacity"
+      }
+    }
+  ]
+}
