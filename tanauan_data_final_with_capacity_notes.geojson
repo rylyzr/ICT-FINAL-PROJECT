@@ -22,16 +22,16 @@
       "type": "Feature",
       "properties": {
         "id": "2",
-        "name": "Brgy. Canramos Coastal Low-Lying Area",
+        "name": "Brgy. Canramos Low-Lying Area",
         "feature_type": "Flood",
         "risk_level": "High",
-        "capacity_or_notes": "Poblacion coastal low-lying area in Tanauan along Leyte Gulf"
+        "capacity_or_notes": "Low-lying area in Brgy. Canramos, Tanauan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.0144,
-          11.1088
+          125.0138,
+          11.1098
         ]
       }
     },
