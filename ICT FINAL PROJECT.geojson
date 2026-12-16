@@ -1,0 +1,311 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0207,
+          11.1093
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "Brgy. San Roque Coastal Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Coastal barangay in Tanauan along Leyte Gulf (~6.7 m elevation); public DRRM materials note coastal erosion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0144,
+          11.1088
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Brgy. Canramos Coastal Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Poblacion coastal low-lying area in Tanauan along Leyte Gulf (~6.2 m elevation)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0322,
+          11.0764
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Brgy. Bislig Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Coastal and low-lying area in Brgy. Bislig, Tanauan (~12.1 m elevation)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0024,
+          11.1052
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Brgy. Pago Low-Lying Sector",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Low-lying sector in Brgy. Pago, Tanauan (~8.5 m elevation)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0266,
+          11.0807
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Brgy. Cabuynan Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Low-lying area in Brgy. Cabuynan, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0162,
+          11.0622
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Brgy. Limbuhan Daku Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Low-lying area in Brgy. Limbuhan Daku, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0137,
+          11.1135
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Brgy. San Miguel Low-Lying Area",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Low-lying coastal and poblacion area in Brgy. San Miguel, Tanauan (~1 m lowest, ~6 m average elevation)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0172,
+          11.1102
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Brgy. Sto. Nino Poblacion Low-Lying Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Low-lying zone in Brgy. Sto. Nino Poblacion, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.019,
+          11.116
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "Brgy. Sta. Cruz Low-Lying Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Coastal low-lying zone in Brgy. Sta. Cruz, Tanauan along Leyte Gulf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0235,
+          11.0672
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Brgy. Limbuhan Guti Terrain Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Terrain zone in Brgy. Limbuhan Guti, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.9949,
+          11.06263
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Brgy. Bairan Multi-Purpose Building / Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "DPWH Leyte 1st DEO multi-purpose building and evacuation center in Brgy. Bairan, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0142,
+          11.105
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Tanauan National High School (Evacuation Site)",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Secondary school designated as an evacuation site in Tanauan, Leyte"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0153,
+          11.1074
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Brgy. Canramos Resilient Shelter Area",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Resilient school building-cum-evacuation center in Brgy. Canramos, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.004,
+          11.1065
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "Brgy. Pago Evacuation Area",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Designated evacuation site in Brgy. Pago, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0185,
+          11.1145
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Brgy. Bagacay Evacuation & MDRRMO Reference Site",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Evacuation center and second MDRRMO office in Brgy. Bagacay, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0195,
+          11.1105
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "Brgy. San Roque Evacuation Area",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Coastal barangay evacuation site in Brgy. San Roque, Tanauan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0158,
+          11.1095
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Tanauan Central School (Evacuation Site)",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Central elementary school evacuation site in Tanauan Poblacion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0154,
+          11.1223
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "Brgy. Calogcog Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Evacuation center in Brgy. Calogcog, Tanauan"
+      }
+    }
+  ]
+}
